@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/yori-project/.github/blob/main/SECURITY.md
+    about: Privately, through the repository's Security tab ("Report a vulnerability"), never in an issue.
